@@ -1,5 +1,7 @@
 # G-MAPP: GPU-accelerated Multi-Agent Planning  and Perception for Reactive Motion Generation
 
+> Update: G-MAPP v2.0 is expected to be publically available near end of November 2026. It will feature lighter modules, simpler installation steps, performance enhancements, and broader software compatibility.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Version](https://img.shields.io/badge/version-v1.0--beta-green)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.12579-b31b1b.svg)](https://arxiv.org/abs/2606.12579)
